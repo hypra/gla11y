@@ -168,3 +168,7 @@ Credits
 Gla11y was developped by Hypra (http://hypra.fr/) and Martin Pieuchot under
 the funding of The Document Foundation tender to implement accessibility
 improvements (#201704-01)
+
+A white paper documents the rationale of the implementation:
+
+https://inria.hal.science/hal-02957129
