@@ -810,8 +810,6 @@ def is_orphan_widget(filename, tree, root, obj, orphan, orphan_root, doprint = F
 
     label = obj.findall("accessibility/property[@name='label']")
 
-    label = obj.findall("accessibility/property[@name='label']")
-
     # Labels special case
     if klass in widgets_labels:
         return False
@@ -885,7 +883,7 @@ def is_orphan_widget(filename, tree, root, obj, orphan, orphan_root, doprint = F
 
         # no label for a button, warn
         if doprint:
-            warn(filename, tree, obj, "button-no-label", "does not have its own label");
+            warn(filename, tree, obj, "button-no-label", "does not have its own label")
         if not is_enabled(obj, "button-no-label", enables, True):
             # Warnings disabled
             return False
@@ -1215,7 +1213,7 @@ def usage(fatal = True):
     print("    - suffixignored : suffixes of widget classes which do not need labelling")
     print("    - needlabel     : widgets which always need labelling (e.g. GtkEntry)")
     print("    - buttons       : widgets which need their own label but not more")
-    print("    (e.g. GtkButton)")
+    print("                      (e.g. GtkButton)")
     print("    - labels        : widgets which provide labels (e.g. GtkLabel)")
     print("  --widgets-print print default widgets lists")
     print("")
