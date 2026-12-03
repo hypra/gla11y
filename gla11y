@@ -810,8 +810,6 @@ def is_orphan_widget(filename, tree, root, obj, orphan, orphan_root, doprint = F
 
     label = obj.findall("accessibility/property[@name='label']")
 
-    label = obj.findall("accessibility/property[@name='label']")
-
     # Labels special case
     if klass in widgets_labels:
         return False
